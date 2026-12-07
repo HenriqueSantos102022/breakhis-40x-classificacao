@@ -1,0 +1,8 @@
+Método,Fonte,Taxa de reconhecimento (%),IC 95% da média
+ResNet50,este trabalho,87.0 ± 6.1,79.3 a 94.6
+MobileNetV2,este trabalho,86.5 ± 6.8,78.0 a 95.0
+EfficientNet-B0,este trabalho,83.4 ± 7.9,73.6 a 93.2
+PFTAS + QDA,Spanhol et al. (2016),83.8 ± 4.1,—
+PFTAS + RF,Spanhol et al. (2016),81.8 ± 2.0,—
+PFTAS + SVM,Spanhol et al. (2016),81.6 ± 3.0,—
+PFTAS + 1-NN,Spanhol et al. (2016),80.9 ± 2.0,—
